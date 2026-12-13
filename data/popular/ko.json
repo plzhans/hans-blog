@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:56:08.039Z",
+  "generated_at": "2026-12-13T13:38:24.479Z",
   "lang": "ko",
   "period": {
     "start_date": "30daysAgo",
@@ -17,7 +17,7 @@
       ],
       "url": "/posts/99-naver-map-openapi-authentication-failed-200-ncpkeyid/",
       "image": "/posts/99-naver-map-openapi-authentication-failed-200-ncpkeyid/assets/1_32d22a0f-7e83-8032-898f-d7ab33128d85.png",
-      "count": 86
+      "count": 88
     },
     {
       "rank": 2,
@@ -30,7 +30,7 @@
       ],
       "url": "/posts/105-mac-office-activation/",
       "image": "/posts/105-mac-office-activation/assets/1_38322a0f-7e83-809e-bbe9-ec706fca96d9.png",
-      "count": 10
+      "count": 9
     },
     {
       "rank": 3,
@@ -47,6 +47,19 @@
     },
     {
       "rank": 4,
+      "slug": "104-synology-dsm-acme-sh-letsencrypt",
+      "title": "Synology DSM 무료 SSL 인증서 발급 방법 | acme.sh + Cloudflare DNS로 Let’s Encrypt 자동 갱신",
+      "description": "Synology DSM에서 acme.sh와 Cloudflare DNS 인증으로 Let’s Encrypt 무료 SSL 인증서를 발급하고 자동 갱신하는 방법을 정리한다. synology_dsm deploy-hook 설정과 2FA 및 Hostname 오류 해결까지 안내한다.",
+      "date": "2026-05-16T05:03:00.000Z",
+      "categories": [
+        "etc"
+      ],
+      "url": "/posts/104-synology-dsm-acme-sh-letsencrypt/",
+      "image": "/posts/104-synology-dsm-acme-sh-letsencrypt/assets/1_38322a0f-7e83-80ac-9410-f92e336bb81a.png",
+      "count": 1
+    },
+    {
+      "rank": 5,
       "slug": "110-samsung-smartthings-api-integration-cli-oauth",
       "title": "Samsung SmartThings API 연동 방법 - CLI 설치부터 OAuth 인증까지",
       "description": "Samsung SmartThings API 연동에 필요한 CLI 설치, OAuth 앱 생성, Redirect URI 설정, 토큰 발급, 디바이스 조회 방법을 단계별로 정리합니다.",
@@ -56,19 +69,6 @@
       ],
       "url": "/posts/110-samsung-smartthings-api-integration-cli-oauth/",
       "image": "/posts/110-samsung-smartthings-api-integration-cli-oauth/assets/1_39522a0f-7e83-8044-b526-d76309a8b4d4.png",
-      "count": 1
-    },
-    {
-      "rank": 5,
-      "slug": "123-hugo-blog-guide",
-      "title": "Hugo 블로그 만들기 - 시작부터 SEO까지",
-      "description": "Notion→Hugo→GitHub Pages로 블로그를 만들고, 커스텀 도메인 연결, 다국어 지원, 보안 헤더 적용까지 순서대로 정리합니다.",
-      "date": "2026-09-03T00:00:00.000Z",
-      "categories": [
-        "web"
-      ],
-      "url": "/posts/123-hugo-blog-guide/",
-      "image": null,
       "count": 1
     },
     {
