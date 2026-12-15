@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:34:41.792Z",
+  "generated_at": "2026-12-15T19:40:35.839Z",
   "lang": "ja",
   "period": {
     "start_date": "30daysAgo",
@@ -17,7 +17,7 @@
       ],
       "url": "/ja/posts/99-naver-map-openapi-authentication-failed-200-ncpkeyid/",
       "image": "/posts/99-naver-map-openapi-authentication-failed-200-ncpkeyid/assets/1_32d22a0f-7e83-8032-898f-d7ab33128d85.png",
-      "count": 89
+      "count": 91
     },
     {
       "rank": 2,
@@ -47,6 +47,19 @@
     },
     {
       "rank": 4,
+      "slug": "103-terraform-practical-guide-aws-sso-assumerole-state-backend",
+      "title": "Terraform 実務ガイド: インストール、plan/apply、AWS SSO・AssumeRole、state backend",
+      "description": "Terraform のインストールから init・plan・apply の基本フローとプロジェクト構成を整理します。AWS 資格情報における SSO と AssumeRole の違い、state 共有のための backend の概念と AWS（S3）の例、最小 IAM 権限と運用のコツまでまとめて確認します。",
+      "date": "2026-05-06T13:52:00.000Z",
+      "categories": [
+        "devops"
+      ],
+      "url": "/ja/posts/103-terraform-practical-guide-aws-sso-assumerole-state-backend/",
+      "image": "/posts/103-terraform-practical-guide-aws-sso-assumerole-state-backend/assets/1_38322a0f-7e83-804b-a963-f4d395ba7a9c.png",
+      "count": 1
+    },
+    {
+      "rank": 5,
       "slug": "104-synology-dsm-acme-sh-letsencrypt",
       "title": "Synology DSM 無料 SSL 証明書の発行方法 | acme.sh + Cloudflare DNS で Let’s Encrypt を自動更新",
       "description": "Synology DSM で acme.sh と Cloudflare DNS 認証を使い、Let's Encrypt 無料 SSL 証明書を発行して自動更新する方法を整理します。synology_dsm deploy-hook の設定と 2FA およびホスト名エラーの解決方法まで案内します。",
@@ -59,7 +72,7 @@
       "count": 1
     },
     {
-      "rank": 5,
+      "rank": 6,
       "slug": "110-samsung-smartthings-api-integration-cli-oauth",
       "title": "Samsung SmartThings API 連携方法 - CLI インストールから OAuth 認証まで",
       "description": "Samsung SmartThings API 連携に必要な CLI インストール、OAuth アプリ作成、Redirect URI 設定、トークン発行、デバイス一覧取得の方法をステップごとに解説します。",
@@ -72,7 +85,20 @@
       "count": 1
     },
     {
-      "rank": 6,
+      "rank": 7,
+      "slug": "118-telegram-chat-backup",
+      "title": "テレグラムのトーク履歴をバックアップする方法 - インストール不要、ブラウザからzipでエクスポート",
+      "description": "テレグラム公式のエクスポートとは異なり、期間指定・特定のトークルーム選択・吹き出し表示・匿名化処理が可能なブラウザ用バックアップツールを紹介します。インストール不要ですぐに使え、サーバーを経由しないためログイン情報が外部に漏れることもありません。",
+      "date": "2026-07-27T05:15:00.000Z",
+      "categories": [
+        "etc"
+      ],
+      "url": "/ja/posts/118-telegram-chat-backup/",
+      "image": "/posts/118-telegram-chat-backup/assets/1_3a822a0f-7e83-8070-a296-d9dffad002b5.png",
+      "count": 1
+    },
+    {
+      "rank": 8,
       "slug": "126-cloudflare-workers-wrangler-dev-deploy",
       "title": "wrangler 使い方 - Cloudflare Workers のローカル開発とデプロイ",
       "description": "wranglerのインストールと型設定、wrangler devでworkerdを立ち上げる方法、そしてデプロイ。wrangler devがフロントエンドの開発サーバーではないという点から。",
@@ -85,7 +111,7 @@
       "count": 1
     },
     {
-      "rank": 7,
+      "rank": 9,
       "slug": "127-cloudflare-workers-cache-tiered-cache",
       "title": "Cloudflare Workers キャッシュ設定方法 - エッジキャッシュとTiered Cache",
       "description": "Workerが外部APIを呼ぶときにキャッシュをかける2つの方法と、知らなければ必ず踏む罠3つ。データセンターごとのキャッシュ・Tiered Cache・キャッシュキー。",
@@ -98,7 +124,7 @@
       "count": 1
     },
     {
-      "rank": 8,
+      "rank": 10,
       "slug": "130-data-go-kr-400-invalid-request-parameter-error",
       "title": "공공데이터포털 API 400 오류 - 헤더에 environment 가 있으면 거부한다",
       "description": "INVALID_REQUEST_PARAMETER_ERROR 는 파라미터 문제가 아닐 수 있다. data.go.kr 은 헤더 값의 environment= 을 거부한다.",
@@ -111,7 +137,7 @@
       "count": 1
     },
     {
-      "rank": 9,
+      "rank": 11,
       "slug": "17-windows-tortoisegit-icon-overlay-fix",
       "title": "Windows で TortoiseGit のアイコンオーバーレイが消えたときの対処法",
       "description": "Windows エクスプローラーで TortoiseGit の状態アイコンが表示されない場合、ShellIconOverlayIdentifiers の上限と優先度を確認します。レジストリ整理と Explorer の再起動でアイコンをすぐに復旧できます。",
@@ -124,7 +150,20 @@
       "count": 1
     },
     {
-      "rank": 10,
+      "rank": 12,
+      "slug": "3-git-svn-clone",
+      "title": "SVN から Git への移行方法: git svn clone",
+      "description": "SVN リポジトリを Git へ移行するときに使う git svn clone の手順をまとめました。authors-file の作り方や -s（std-layout）オプションの意味、インストールリンクと確認コマンドを押さえて、すぐに移行を始めましょう。",
+      "date": "2019-12-01T10:03:00.000Z",
+      "categories": [
+        "git"
+      ],
+      "url": "/ja/posts/3-git-svn-clone/",
+      "image": "/posts/3-git-svn-clone/assets/1_31222a0f-7e83-80a0-8b33-d762b23a0011.png",
+      "count": 1
+    },
+    {
+      "rank": 13,
       "slug": "80-redis-dump-vs-aof",
       "title": "Redis dump vs aof",
       "description": "Redisの永続化方式であるRDB(Dump)、AOF、Hybrid AOFの違いとredis.confの主要設定を比較整理しました。BGSAVE・fsync・COWの影響と選定基準を理解し、データ損失リスクと再起動時間をバランス良く最適化しましょう。",
@@ -137,7 +176,7 @@
       "count": 1
     },
     {
-      "rank": 11,
+      "rank": 14,
       "slug": "94-hugo-github-blog",
       "title": "Hugo + GitHubでブログを作る",
       "description": "Notion→Markdown変換→Hugoビルド→GitHub Pagesデプロイという流れで個人ブログを構築する過程をまとめました。Hugoのインストールとm10cテーマの適用、GitHub Actionsによる自動デプロイ、baseURL設定の注意点まで実践し、デプロイエラーを減らしましょう。",
@@ -147,6 +186,19 @@
       ],
       "url": "/ja/posts/94-hugo-github-blog/",
       "image": "/posts/94-hugo-github-blog/assets/1_30a22a0f-7e83-80c6-b1d4-ed75cfa333a7.png",
+      "count": 1
+    },
+    {
+      "rank": 15,
+      "slug": "98-wg-easy-wireguard-masquerade-exclude-openvpn-client-ip",
+      "title": "wg-easy WireGuard MASQUERADE 除外設定でOpenVPNクライアントIPを維持する方法",
+      "description": "wg-easy WireGuardでMASQUERADEによりリクエストIPがVPNサーバーIPに置き換わる原因と解決策をまとめます。iptables NATルールで特定の宛先帯域を除外し、OpenVPNクライアントのプライベートIPをそのままログに残します。",
+      "date": "2026-03-19T06:06:00.000Z",
+      "categories": [
+        "networking"
+      ],
+      "url": "/ja/posts/98-wg-easy-wireguard-masquerade-exclude-openvpn-client-ip/",
+      "image": "/posts/98-wg-easy-wireguard-masquerade-exclude-openvpn-client-ip/assets/1_32822a0f-7e83-8086-99d3-e8f53af5998c.png",
       "count": 1
     }
   ]
