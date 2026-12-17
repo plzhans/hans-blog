@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:49:02.723Z",
+  "generated_at": "2026-12-17T06:13:12.290Z",
   "lang": "en",
   "period": {
     "start_date": "30daysAgo",
@@ -17,7 +17,7 @@
       ],
       "url": "/en/posts/99-naver-map-openapi-authentication-failed-200-ncpkeyid/",
       "image": "/posts/99-naver-map-openapi-authentication-failed-200-ncpkeyid/assets/1_32d22a0f-7e83-8032-898f-d7ab33128d85.png",
-      "count": 93
+      "count": 95
     },
     {
       "rank": 2,
@@ -177,19 +177,6 @@
     },
     {
       "rank": 14,
-      "slug": "94-hugo-github-blog",
-      "title": "Building a Blog with Hugo + GitHub",
-      "description": "A walkthrough of building a personal blog using the Notion → Markdown conversion → Hugo build → GitHub Pages deployment flow. Follow along with Hugo installation, applying the m10c theme, automated deployment with GitHub Actions, and baseURL configuration pitfalls to reduce deployment errors.",
-      "date": "2026-02-10T08:46:00.000Z",
-      "categories": [
-        "web"
-      ],
-      "url": "/en/posts/94-hugo-github-blog/",
-      "image": "/posts/94-hugo-github-blog/assets/1_30a22a0f-7e83-80c6-b1d4-ed75cfa333a7.png",
-      "count": 1
-    },
-    {
-      "rank": 15,
       "slug": "98-wg-easy-wireguard-masquerade-exclude-openvpn-client-ip",
       "title": "Keeping the OpenVPN Client IP with a wg-easy WireGuard MASQUERADE Exception",
       "description": "This post explains why the request IP gets replaced with the VPN server IP due to MASQUERADE in wg-easy WireGuard, and how to fix it. By excluding a specific destination range from the iptables NAT rule, the OpenVPN client's private IP is preserved as-is in the logs.",

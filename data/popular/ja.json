@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:49:02.728Z",
+  "generated_at": "2026-12-17T06:13:12.294Z",
   "lang": "ja",
   "period": {
     "start_date": "30daysAgo",
@@ -17,7 +17,7 @@
       ],
       "url": "/ja/posts/99-naver-map-openapi-authentication-failed-200-ncpkeyid/",
       "image": "/posts/99-naver-map-openapi-authentication-failed-200-ncpkeyid/assets/1_32d22a0f-7e83-8032-898f-d7ab33128d85.png",
-      "count": 93
+      "count": 95
     },
     {
       "rank": 2,
@@ -177,19 +177,6 @@
     },
     {
       "rank": 14,
-      "slug": "94-hugo-github-blog",
-      "title": "Hugo + GitHubでブログを作る",
-      "description": "Notion→Markdown変換→Hugoビルド→GitHub Pagesデプロイという流れで個人ブログを構築する過程をまとめました。Hugoのインストールとm10cテーマの適用、GitHub Actionsによる自動デプロイ、baseURL設定の注意点まで実践し、デプロイエラーを減らしましょう。",
-      "date": "2026-02-10T08:46:00.000Z",
-      "categories": [
-        "web"
-      ],
-      "url": "/ja/posts/94-hugo-github-blog/",
-      "image": "/posts/94-hugo-github-blog/assets/1_30a22a0f-7e83-80c6-b1d4-ed75cfa333a7.png",
-      "count": 1
-    },
-    {
-      "rank": 15,
       "slug": "98-wg-easy-wireguard-masquerade-exclude-openvpn-client-ip",
       "title": "wg-easy WireGuard MASQUERADE 除外設定でOpenVPNクライアントIPを維持する方法",
       "description": "wg-easy WireGuardでMASQUERADEによりリクエストIPがVPNサーバーIPに置き換わる原因と解決策をまとめます。iptables NATルールで特定の宛先帯域を除外し、OpenVPNクライアントのプライベートIPをそのままログに残します。",
