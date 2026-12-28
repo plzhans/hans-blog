@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:07:04.227Z",
+  "generated_at": "2026-12-28T07:02:40.843Z",
   "lang": "en",
   "period": {
     "start_date": "30daysAgo",
@@ -17,7 +17,7 @@
       ],
       "url": "/en/posts/99-naver-map-openapi-authentication-failed-200-ncpkeyid/",
       "image": "/posts/99-naver-map-openapi-authentication-failed-200-ncpkeyid/assets/1_32d22a0f-7e83-8032-898f-d7ab33128d85.png",
-      "count": 79
+      "count": 72
     },
     {
       "rank": 2,
@@ -138,6 +138,19 @@
     },
     {
       "rank": 11,
+      "slug": "13-git-ssh-key-setup-and-remote-access",
+      "title": "Accessing Git remotes over SSH: from key generation to registration",
+      "description": "A complete walkthrough for connecting to Git remotes via SSH. Compare HTTPS vs SSH, generate Ed25519 keys, set proper chmod permissions, register the public key on GitHub/GitLab, and verify with ssh -T so you can eliminate authentication issues quickly.",
+      "date": "2025-02-16T09:15:00.000Z",
+      "categories": [
+        "git"
+      ],
+      "url": "/en/posts/13-git-ssh-key-setup-and-remote-access/",
+      "image": "/posts/13-git-ssh-key-setup-and-remote-access/assets/1_31422a0f-7e83-80d2-875f-dc4e50a32f38.png",
+      "count": 1
+    },
+    {
+      "rank": 12,
       "slug": "130-data-go-kr-400-invalid-request-parameter-error",
       "title": "공공데이터포털 API 400 오류 - 헤더에 environment 가 있으면 거부한다",
       "description": "INVALID_REQUEST_PARAMETER_ERROR 는 파라미터 문제가 아닐 수 있다. data.go.kr 은 헤더 값의 environment= 을 거부한다.",
@@ -150,7 +163,7 @@
       "count": 1
     },
     {
-      "rank": 12,
+      "rank": 13,
       "slug": "17-windows-tortoisegit-icon-overlay-fix",
       "title": "How to fix missing TortoiseGit icon overlays on Windows",
       "description": "When Windows Explorer hides TortoiseGit status icons, check the ShellIconOverlayIdentifiers limit and priority. Clean up the registry and restart Explorer to bring the overlays back instantly.",
@@ -163,7 +176,7 @@
       "count": 1
     },
     {
-      "rank": 13,
+      "rank": 14,
       "slug": "3-git-svn-clone",
       "title": "How to migrate SVN to Git: git svn clone",
       "description": "A quick guide to using git svn clone when migrating an SVN repository to Git. Learn how to prepare an authors file, what the -s (std-layout) option means, and which install links and verification commands to use so you can start the migration right away.",
@@ -176,7 +189,7 @@
       "count": 1
     },
     {
-      "rank": 14,
+      "rank": 15,
       "slug": "80-redis-dump-vs-aof",
       "title": "Redis dump vs aof",
       "description": "Compare Redis persistence options (RDB/Dump, AOF, and Hybrid AOF) along with key redis.conf settings, BGSAVE/fsync/COW impacts, and selection criteria that balance data loss risk with restart time.",
@@ -189,7 +202,7 @@
       "count": 1
     },
     {
-      "rank": 15,
+      "rank": 16,
       "slug": "86-github-pages-custom-domain",
       "title": "Using a Custom Domain with GitHub Pages",
       "description": "This post summarizes the CNAME/A/AAAA record settings and the Pages Custom domain setup steps needed to connect a custom domain to GitHub Pages. It also covers the difference in how the CNAME file is handled between Actions and branch deployments, verifying DNS with dig, and why Enforce HTTPS fails to turn on because of a CAA record.",
@@ -202,7 +215,7 @@
       "count": 1
     },
     {
-      "rank": 16,
+      "rank": 17,
       "slug": "94-hugo-github-blog",
       "title": "Building a Blog with Hugo + GitHub",
       "description": "A walkthrough of building a personal blog using the Notion → Markdown conversion → Hugo build → GitHub Pages deployment flow. Follow along with Hugo installation, applying the m10c theme, automated deployment with GitHub Actions, and baseURL configuration pitfalls to reduce deployment errors.",
@@ -215,7 +228,7 @@
       "count": 1
     },
     {
-      "rank": 17,
+      "rank": 18,
       "slug": "98-wg-easy-wireguard-masquerade-exclude-openvpn-client-ip",
       "title": "Keeping the OpenVPN Client IP with a wg-easy WireGuard MASQUERADE Exception",
       "description": "This post explains why the request IP gets replaced with the VPN server IP due to MASQUERADE in wg-easy WireGuard, and how to fix it. By excluding a specific destination range from the iptables NAT rule, the OpenVPN client's private IP is preserved as-is in the logs.",
