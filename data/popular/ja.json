@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:56:12.899Z",
+  "generated_at": "2027-01-01T07:20:19.639Z",
   "lang": "ja",
   "period": {
     "start_date": "30daysAgo",
@@ -17,7 +17,7 @@
       ],
       "url": "/ja/posts/99-naver-map-openapi-authentication-failed-200-ncpkeyid/",
       "image": "/posts/99-naver-map-openapi-authentication-failed-200-ncpkeyid/assets/1_32d22a0f-7e83-8032-898f-d7ab33128d85.png",
-      "count": 52
+      "count": 47
     },
     {
       "rank": 2,
@@ -30,7 +30,7 @@
       ],
       "url": "/ja/posts/105-mac-office-activation/",
       "image": "/posts/105-mac-office-activation/assets/1_38322a0f-7e83-809e-bbe9-ec706fca96d9.png",
-      "count": 8
+      "count": 9
     },
     {
       "rank": 3,
@@ -43,7 +43,7 @@
       ],
       "url": "/ja/posts/39-https-tls-ssl-free-vs-paid-certificates/",
       "image": "/posts/39-https-tls-ssl-free-vs-paid-certificates/assets/1_2fe22a0f-7e83-805c-bf08-d71559e37b4a.png",
-      "count": 6
+      "count": 7
     },
     {
       "rank": 4,
@@ -56,7 +56,7 @@
       ],
       "url": "/ja/posts/104-synology-dsm-acme-sh-letsencrypt/",
       "image": "/posts/104-synology-dsm-acme-sh-letsencrypt/assets/1_38322a0f-7e83-80ac-9410-f92e336bb81a.png",
-      "count": 2
+      "count": 3
     },
     {
       "rank": 5,
@@ -69,7 +69,7 @@
       ],
       "url": "/ja/posts/10-tortoisegit-clear-saved-authentication-data/",
       "image": "/posts/10-tortoisegit-clear-saved-authentication-data/assets/1_31222a0f-7e83-80ae-9ee2-d7e9823934ad.png",
-      "count": 1
+      "count": 2
     },
     {
       "rank": 6,
@@ -82,10 +82,23 @@
       ],
       "url": "/ja/posts/102-age-recipients-team-encryption-guide/",
       "image": "/posts/102-age-recipients-team-encryption-guide/assets/1_38322a0f-7e83-80a2-ba17-e65632a1b3af.png",
-      "count": 1
+      "count": 2
     },
     {
       "rank": 7,
+      "slug": "130-data-go-kr-400-invalid-request-parameter-error",
+      "title": "공공데이터포털 API 400 오류 - 헤더에 environment 가 있으면 거부한다",
+      "description": "INVALID_REQUEST_PARAMETER_ERROR 는 파라미터 문제가 아닐 수 있다. data.go.kr 은 헤더 값의 environment= 을 거부한다.",
+      "date": "2026-09-16T14:55:00.000Z",
+      "categories": [
+        "develop"
+      ],
+      "url": "/posts/130-data-go-kr-400-invalid-request-parameter-error/",
+      "image": "/posts/130-data-go-kr-400-invalid-request-parameter-error/assets/1_3dd22a0f-7e83-8111-9893-f6ccdf4c2ddc.jpg",
+      "count": 2
+    },
+    {
+      "rank": 8,
       "slug": "103-terraform-practical-guide-aws-sso-assumerole-state-backend",
       "title": "Terraform 実務ガイド: インストール、plan/apply、AWS SSO・AssumeRole、state backend",
       "description": "Terraform のインストールから init・plan・apply の基本フローとプロジェクト構成を整理します。AWS 資格情報における SSO と AssumeRole の違い、state 共有のための backend の概念と AWS（S3）の例、最小 IAM 権限と運用のコツまでまとめて確認します。",
@@ -98,7 +111,7 @@
       "count": 1
     },
     {
-      "rank": 8,
+      "rank": 9,
       "slug": "110-samsung-smartthings-api-integration-cli-oauth",
       "title": "Samsung SmartThings API 連携方法 - CLI インストールから OAuth 認証まで",
       "description": "Samsung SmartThings API 連携に必要な CLI インストール、OAuth アプリ作成、Redirect URI 設定、トークン発行、デバイス一覧取得の方法をステップごとに解説します。",
@@ -111,7 +124,7 @@
       "count": 1
     },
     {
-      "rank": 9,
+      "rank": 10,
       "slug": "113-claude-code-ollama-local-llm",
       "title": "Claude CodeをOllamaローカルLLMで使う方法",
       "description": "Claude CodeをOllamaローカルLLMに接続する方法を説明します。Claude互換API、環境変数、モデル選択、LiteLLMプロキシが必要な場合まで整理します。",
@@ -124,7 +137,7 @@
       "count": 1
     },
     {
-      "rank": 10,
+      "rank": 11,
       "slug": "115-oracle-cloud-always-free-a1-instance-ssh-security",
       "title": "Oracle Cloud Always Free A1インスタンスの作成方法 - パブリックIP接続とSSHセキュリティ設定",
       "description": "Oracle Cloud Always Free A1(ARM)インスタンスを作成する方法を段階的にまとめます。無料スペックの選択からパブリックIPの接続、SSHキーの設定、VCN Security ListとNSGによるSSH 22番ポートの制限までを含みます。",
@@ -137,7 +150,7 @@
       "count": 1
     },
     {
-      "rank": 11,
+      "rank": 12,
       "slug": "118-telegram-chat-backup",
       "title": "テレグラムのトーク履歴をバックアップする方法 - インストール不要、ブラウザからzipでエクスポート",
       "description": "テレグラム公式のエクスポートとは異なり、期間指定・特定のトークルーム選択・吹き出し表示・匿名化処理が可能なブラウザ用バックアップツールを紹介します。インストール不要ですぐに使え、サーバーを経由しないためログイン情報が外部に漏れることもありません。",
@@ -150,7 +163,7 @@
       "count": 1
     },
     {
-      "rank": 12,
+      "rank": 13,
       "slug": "120-cloudflare-security-headers-hsts-csp",
       "title": "SEO監査が指摘するセキュリティヘッダー4つを、Cloudflareでコードなしに適用する",
       "description": "SEO監査レポートがHSTS・CSP・X-Content-Type-Options・Referrer-Policyを指摘する理由と、各ヘッダーの役割を整理します。値が固定されたヘッダーはCloudflare Transform Rulesで、頻繁に変わるCSPはHTMLのmetaタグで分けて管理する方法と、metaではframe-ancestorsが使えないためX-Frame-Optionsが必要な理由を扱います。",
@@ -163,7 +176,33 @@
       "count": 1
     },
     {
-      "rank": 13,
+      "rank": 14,
+      "slug": "124-cloudflare-workers-static-site-guide",
+      "title": "Cloudflare Workers 静的サイトガイド - デプロイからSEOまで",
+      "description": "静的サイトをCloudflareに載せ、その前にコードを一枚重ねてSEOを改善するまで。4編に分けて整理したシリーズの案内板。",
+      "date": "2026-09-11T13:01:00.000Z",
+      "categories": [
+        "web"
+      ],
+      "url": "/ja/posts/124-cloudflare-workers-static-site-guide/",
+      "image": "/posts/124-cloudflare-workers-static-site-guide/assets/1_3d822a0f-7e83-818c-8060-c230fe8eebe7.jpg",
+      "count": 1
+    },
+    {
+      "rank": 15,
+      "slug": "129-sentry-trace-headers-trace-propagation-targets",
+      "title": "Sentry のトレースヘッダー - 出ていくすべてのリクエストに付く理由と tracePropagationTargets",
+      "description": "Sentry は出ていくすべてのリクエストに sentry-trace と baggage を付けます。なぜ付くのかと、tracePropagationTargets で絞る方法。",
+      "date": "2026-09-16T14:55:00.000Z",
+      "categories": [
+        "develop"
+      ],
+      "url": "/ja/posts/129-sentry-trace-headers-trace-propagation-targets/",
+      "image": "/posts/129-sentry-trace-headers-trace-propagation-targets/assets/1_3dd22a0f-7e83-81f2-a997-f8cc7e65a827.jpg",
+      "count": 1
+    },
+    {
+      "rank": 16,
       "slug": "13-git-ssh-key-setup-and-remote-access",
       "title": "Git リモートへ SSH で接続する: キー生成から登録まで",
       "description": "Git リモートに SSH で接続する手順をまとめました。HTTPS と SSH の違いを比較し、Ed25519 キー生成、chmod 権限調整、GitHub/GitLab への公開鍵登録、ssh -T での動作確認までを一気に把握できます。",
@@ -176,94 +215,55 @@
       "count": 1
     },
     {
-      "rank": 14,
-      "slug": "130-data-go-kr-400-invalid-request-parameter-error",
-      "title": "공공데이터포털 API 400 오류 - 헤더에 environment 가 있으면 거부한다",
-      "description": "INVALID_REQUEST_PARAMETER_ERROR 는 파라미터 문제가 아닐 수 있다. data.go.kr 은 헤더 값의 environment= 을 거부한다.",
+      "rank": 17,
+      "slug": "131-robots-txt-ai-crawler-content-signals",
+      "title": "robots.txt で AI クローラーを制御する - 検索・学習・エージェントを分けて許可する方法",
+      "description": "AI クローラーのせいで robots.txt に書くことが増えました。用途別のボット名と Google-Extended と Content-Signal を整理します。",
       "date": "2026-09-16T14:55:00.000Z",
       "categories": [
-        "develop"
+        "web"
       ],
-      "url": "/posts/130-data-go-kr-400-invalid-request-parameter-error/",
-      "image": "/posts/130-data-go-kr-400-invalid-request-parameter-error/assets/1_3dd22a0f-7e83-8111-9893-f6ccdf4c2ddc.jpg",
-      "count": 1
-    },
-    {
-      "rank": 15,
-      "slug": "17-windows-tortoisegit-icon-overlay-fix",
-      "title": "Windows で TortoiseGit のアイコンオーバーレイが消えたときの対処法",
-      "description": "Windows エクスプローラーで TortoiseGit の状態アイコンが表示されない場合、ShellIconOverlayIdentifiers の上限と優先度を確認します。レジストリ整理と Explorer の再起動でアイコンをすぐに復旧できます。",
-      "date": "2021-02-27T02:00:00.000Z",
-      "categories": [
-        "git"
-      ],
-      "url": "/ja/posts/17-windows-tortoisegit-icon-overlay-fix/",
-      "image": "/posts/17-windows-tortoisegit-icon-overlay-fix/assets/1_31422a0f-7e83-801f-a182-fce89d37a3c2.png",
-      "count": 1
-    },
-    {
-      "rank": 16,
-      "slug": "3-git-svn-clone",
-      "title": "SVN から Git への移行方法: git svn clone",
-      "description": "SVN リポジトリを Git へ移行するときに使う git svn clone の手順をまとめました。authors-file の作り方や -s（std-layout）オプションの意味、インストールリンクと確認コマンドを押さえて、すぐに移行を始めましょう。",
-      "date": "2019-12-01T10:03:00.000Z",
-      "categories": [
-        "git"
-      ],
-      "url": "/ja/posts/3-git-svn-clone/",
-      "image": "/posts/3-git-svn-clone/assets/1_31222a0f-7e83-80a0-8b33-d762b23a0011.png",
-      "count": 1
-    },
-    {
-      "rank": 17,
-      "slug": "80-redis-dump-vs-aof",
-      "title": "Redis dump vs aof",
-      "description": "Redisの永続化方式であるRDB(Dump)、AOF、Hybrid AOFの違いとredis.confの主要設定を比較整理しました。BGSAVE・fsync・COWの影響と選定基準を理解し、データ損失リスクと再起動時間をバランス良く最適化しましょう。",
-      "date": "2025-06-10T07:16:00.000Z",
-      "categories": [
-        "database"
-      ],
-      "url": "/ja/posts/80-redis-dump-vs-aof/",
-      "image": "/posts/80-redis-dump-vs-aof/assets/1_30a22a0f-7e83-80cb-9a95-d16bdf73a662.png",
+      "url": "/ja/posts/131-robots-txt-ai-crawler-content-signals/",
+      "image": "/posts/131-robots-txt-ai-crawler-content-signals/assets/1_3dd22a0f-7e83-81b3-9ca5-fb1ae5e5862d.jpg",
       "count": 1
     },
     {
       "rank": 18,
-      "slug": "86-github-pages-custom-domain",
-      "title": "GitHub Pagesでカスタムドメインを使う方法",
-      "description": "GitHub Pagesにカスタムドメインを接続する際に必要なCNAME・A/AAAAレコードの設定と、PagesのCustom domain適用手順をまとめました。ActionsとブランチデプロイでのCNAMEファイルの扱いの違い、digによるDNS確認、CAAレコードが原因でEnforce HTTPSがオンにならない理由まで扱います。",
-      "date": "2026-02-10T07:34:00.000Z",
+      "slug": "132-cloudflare-ai-crawl-control-managed-robots-txt",
+      "title": "CloudflareでAIボットをブロックする - Managed robots.txt と AI Crawl Control",
+      "description": "Cloudflare が robots.txt を代わりに書き、AIボットをエッジでブロックします。どのボットがどれだけ取っていったかも見せてくれます。",
+      "date": "2026-09-16T14:39:00.000Z",
       "categories": [
         "web"
       ],
-      "url": "/ja/posts/86-github-pages-custom-domain/",
-      "image": "/posts/86-github-pages-custom-domain/assets/1_30a22a0f-7e83-80e7-8f4c-f143df1f0d00.png",
+      "url": "/ja/posts/132-cloudflare-ai-crawl-control-managed-robots-txt/",
+      "image": "/posts/132-cloudflare-ai-crawl-control-managed-robots-txt/assets/1_3dd22a0f-7e83-81e9-ab71-dd552f2abd95.jpg",
       "count": 1
     },
     {
       "rank": 19,
-      "slug": "94-hugo-github-blog",
-      "title": "Hugo + GitHubでブログを作る",
-      "description": "Notion→Markdown変換→Hugoビルド→GitHub Pagesデプロイという流れで個人ブログを構築する過程をまとめました。Hugoのインストールとm10cテーマの適用、GitHub Actionsによる自動デプロイ、baseURL設定の注意点まで実践し、デプロイエラーを減らしましょう。",
-      "date": "2026-02-10T08:46:00.000Z",
+      "slug": "134-garage-docker-install-s3-object-storage",
+      "title": "Garage のインストールと構成 - Docker で動かす S3 互換オブジェクトストレージ",
+      "description": "missing field s3_region から署名のリージョン不一致まで。Docker Compose で Garage を起動し、バケットにオブジェクトを入れるまでを扱います。",
+      "date": "2026-09-23T10:56:00.000Z",
       "categories": [
-        "web"
+        "infra"
       ],
-      "url": "/ja/posts/94-hugo-github-blog/",
-      "image": "/posts/94-hugo-github-blog/assets/1_30a22a0f-7e83-80c6-b1d4-ed75cfa333a7.png",
+      "url": "/ja/posts/134-garage-docker-install-s3-object-storage/",
+      "image": "/posts/134-garage-docker-install-s3-object-storage/assets/1_3e422a0f-7e83-816a-8dd3-fc8f62a53a59.jpg",
       "count": 1
     },
     {
       "rank": 20,
-      "slug": "98-wg-easy-wireguard-masquerade-exclude-openvpn-client-ip",
-      "title": "wg-easy WireGuard MASQUERADE 除外設定でOpenVPNクライアントIPを維持する方法",
-      "description": "wg-easy WireGuardでMASQUERADEによりリクエストIPがVPNサーバーIPに置き換わる原因と解決策をまとめます。iptables NATルールで特定の宛先帯域を除外し、OpenVPNクライアントのプライベートIPをそのままログに残します。",
-      "date": "2026-03-19T06:06:00.000Z",
+      "slug": "135-garage-webui-install-docker-compose",
+      "title": "garage-webui のインストール - Garage のクラスタとバケットをブラウザから管理する",
+      "description": "Garage に garage-webui を追加して、レイアウト・バケット・キーをブラウザから管理します。compose のサービス 1 つと htpasswd のログイン設定です。",
+      "date": "2026-09-23T10:56:00.000Z",
       "categories": [
-        "networking"
+        "infra"
       ],
-      "url": "/ja/posts/98-wg-easy-wireguard-masquerade-exclude-openvpn-client-ip/",
-      "image": "/posts/98-wg-easy-wireguard-masquerade-exclude-openvpn-client-ip/assets/1_32822a0f-7e83-8086-99d3-e8f53af5998c.png",
+      "url": "/ja/posts/135-garage-webui-install-docker-compose/",
+      "image": "/posts/135-garage-webui-install-docker-compose/assets/1_3e422a0f-7e83-81ac-be01-c24ca688240a.jpg",
       "count": 1
     }
   ]
